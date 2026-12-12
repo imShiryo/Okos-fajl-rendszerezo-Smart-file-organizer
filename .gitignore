@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtuális környezetek
+.venv/
+venv/
+env/
+
+# Tesztelés
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Fejlesztői környezetek fájljai
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Ideiglenes fájlok
+*.tmp
+*.bak
+*~
+
+# Naplók: a mappa megmarad (.gitkeep), a naplófájlok nem kerülnek fel
+logs/*
+!logs/.gitkeep
+
+# Futás közben létrejövő diagramok
+results/*
+!results/.gitkeep
+
+# A mintafájlok a data/create_sample_files.py szkripttel újra létrehozhatók
+data/sample_files/*
+!data/sample_files/.gitkeep
